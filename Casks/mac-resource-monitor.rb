@@ -1,6 +1,6 @@
 cask "mac-resource-monitor" do
-  version "1.1.9"
-  sha256 "09290b86956160d4df7a785854477187b09614089d548c1a1b519da246ce3fe7"
+  version "1.1.10"
+  sha256 "67bf75df9d080853d236c1eaad2c346e44ee3db466c2fc1955d43a479a9ac174"
 
   url "https://github.com/NeatMacApps/NeatMonitor/releases/download/v#{version}/Mac-Resource-Monitor-#{version}.dmg"
   name "NeatMonitor"

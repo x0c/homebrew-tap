@@ -35,8 +35,8 @@ Install the signed and notarized apps below on supported macOS versions:
 brew install --cask x0c/tap/neatwebapp
 brew install --cask x0c/tap/neatpaste
 brew install --cask x0c/tap/neateditor
-brew install --cask x0c/tap/handy-switch
-brew install --cask x0c/tap/mac-resource-monitor
+brew install --cask x0c/tap/neatswitch
+brew install --cask x0c/tap/neatmonitor
 ```
 
 - **[NeatWebApp](https://github.com/NeatMacApps/NeatWebApp)** (macOS 15+): focused website apps with a notch launcher and floating activity Dock.

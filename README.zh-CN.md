@@ -35,8 +35,8 @@ brew services start standup-reminder
 brew install --cask x0c/tap/neatwebapp
 brew install --cask x0c/tap/neatpaste
 brew install --cask x0c/tap/neateditor
-brew install --cask x0c/tap/handy-switch
-brew install --cask x0c/tap/mac-resource-monitor
+brew install --cask x0c/tap/neatswitch
+brew install --cask x0c/tap/neatmonitor
 ```
 
 - **[NeatWebApp](https://github.com/NeatMacApps/NeatWebApp)**（macOS 15+）：从刘海启动网站应用，用悬浮活动 Dock 收起窗口。

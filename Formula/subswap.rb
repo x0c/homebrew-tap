@@ -1,18 +1,18 @@
 class Subswap < Formula
   desc "Switch Claude Code, Codex, Kimi Code, Cursor, OpenCode and Command Code accounts"
   homepage "https://github.com/x0c/subswap"
-  version "1.17.2"
+  version "1.17.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/x0c/subswap/releases/download/v1.17.2/subswap-v1.17.2-aarch64-apple-darwin.tar.gz"
-      sha256 "274080c912d8a207dd4e794f83be258e540f8fa8dd0842b713a747416add3d37"
+      url "https://github.com/x0c/subswap/releases/download/v1.17.3/subswap-v1.17.3-aarch64-apple-darwin.tar.gz"
+      sha256 "8211e755be66523746773b71b0a88487daf7310238f1aa50577dda1f86180091"
     end
 
     on_intel do
-      url "https://github.com/x0c/subswap/releases/download/v1.17.2/subswap-v1.17.2-x86_64-apple-darwin.tar.gz"
-      sha256 "0734d48184fc8e8e038b19ff2effa31e06de907f963f0bd69b43e5e128a9e043"
+      url "https://github.com/x0c/subswap/releases/download/v1.17.3/subswap-v1.17.3-x86_64-apple-darwin.tar.gz"
+      sha256 "81cf3390380a8ef9009b681d37cfe9c560ba64c5ddb8adee2af6ac886f445fd4"
     end
   end
 
@@ -20,13 +20,13 @@ class Subswap < Formula
     depends_on "dbus"
 
     on_arm do
-      url "https://github.com/x0c/subswap/releases/download/v1.17.2/subswap-v1.17.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "45c329382eaffc14f7a538fcc252891df71506bed3bdb82471fd18bf2ca508da"
+      url "https://github.com/x0c/subswap/releases/download/v1.17.3/subswap-v1.17.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6f68e5aef121106184c8bbf50251057da680447dee4aef493d8f94d240db688f"
     end
 
     on_intel do
-      url "https://github.com/x0c/subswap/releases/download/v1.17.2/subswap-v1.17.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "06c749b9e96e9e034de65a129011d0dcc088447feda4c64fa231b18916057e9e"
+      url "https://github.com/x0c/subswap/releases/download/v1.17.3/subswap-v1.17.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7fec0b8cabf4082bebbc3cdf7e394badf29400aceb16b6fd59f607b44c6e46c6"
     end
   end
 

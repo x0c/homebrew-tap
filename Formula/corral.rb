@@ -5,22 +5,22 @@ class Corral < Formula
 
   desc "Terminal session handoff tool for Claude Code, Codex CLI, OpenCode, Cursor, Pi, and Antigravity"
   homepage "https://github.com/corral-dev/corral"
-  version "1.0.5"
+  version "1.0.6"
   license "MIT"
 
   on_macos do
-    url "https://github.com/corral-dev/corral/releases/download/v1.0.5/corral-1.0.5-cp310-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl"
-    sha256 "02905575c75952a8a55f34db27d4fd577602fc8407fb9a01b1ee4c7f28500309"
+    url "https://github.com/corral-dev/corral/releases/download/v1.0.6/corral-1.0.6-cp310-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl"
+    sha256 "26b59a74c6d9bf764a3a3baf0eed9ca6c2fb10d89f1e9401ee9f885e29e0d5df"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/corral-dev/corral/releases/download/v1.0.5/corral-1.0.5-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
-      sha256 "5e8ece2e08fef621e41bb1aff94631f5b962e873a54305051ddb36648b7c0fe1"
+      url "https://github.com/corral-dev/corral/releases/download/v1.0.6/corral-1.0.6-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      sha256 "6292cf2cd12053012b3cd265201df028e495e18a43a0660cee3c61ac508acc8f"
     end
     on_arm do
-      url "https://github.com/corral-dev/corral/releases/download/v1.0.5/corral-1.0.5-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl"
-      sha256 "60f284b03c9bf833851abbdaf99357b26e41da830cc2bad13ae08eed5386782a"
+      url "https://github.com/corral-dev/corral/releases/download/v1.0.6/corral-1.0.6-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl"
+      sha256 "4c1ed49396e7baf995217abd97a3a3a350286724248935d7a556117ee64892ff"
     end
   end
 
@@ -29,14 +29,14 @@ class Corral < Formula
 
   on_macos do
     resource "sesskit" do
-      url "https://github.com/x0c/sesskit/releases/download/v0.3.16/sesskit-0.3.16-cp310-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl"
-      sha256 "8d467c830b666bfdc32a9724e5e65c123f46862487e4d7ef972cdf93edbbfd79"
+      url "https://github.com/x0c/sesskit/releases/download/v0.3.17/sesskit-0.3.17-cp310-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl"
+      sha256 "17b104e63c0135c006b46db37be90da5917bbd538026b3abc9164a358ec6223a"
     end
   end
   on_linux do
     resource "sesskit" do
-      url "https://github.com/x0c/sesskit/releases/download/v0.3.16/sesskit-0.3.16-py3-none-any.whl"
-      sha256 "9657d4b5ae11bfcf34ec08bea1fe54331483d0d2f67f1bc87cf4ba4057374d55"
+      url "https://github.com/x0c/sesskit/releases/download/v0.3.17/sesskit-0.3.17-py3-none-any.whl"
+      sha256 "0586d528334eaa473ae667ba220b6a5a617505f0c729a8ee4438de4b4644a8f2"
     end
   end
 

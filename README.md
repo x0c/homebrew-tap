@@ -1,6 +1,6 @@
 # x0c/homebrew-tap
 
-Homebrew tap for [subswap](https://github.com/x0c/subswap), [corral](https://github.com/corral-dev/corral), and [standup-reminder](https://github.com/x0c/standup-reminder).
+Homebrew tap for [subswap](https://github.com/x0c/subswap), [corral](https://github.com/corral-dev/corral-tui), and [standup-reminder](https://github.com/x0c/standup-reminder).
 
 ```bash
 brew install x0c/tap/subswap

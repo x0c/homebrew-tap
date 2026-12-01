@@ -2,7 +2,7 @@
 
 # x0c/homebrew-tap
 
-面向 [subswap](https://github.com/x0c/subswap)、[corral](https://github.com/corral-dev/corral)、[agentsync](https://github.com/x0c/agentsync) 以及 [NeatMacApps](https://github.com/NeatMacApps) 原生 Mac 工具集的共用 Homebrew tap。
+面向 [subswap](https://github.com/x0c/subswap)、[corral](https://github.com/corral-dev/corral-tui)、[agentsync](https://github.com/x0c/agentsync) 以及 [NeatMacApps](https://github.com/NeatMacApps) 原生 Mac 工具集的共用 Homebrew tap。
 
 ```bash
 brew install x0c/tap/subswap

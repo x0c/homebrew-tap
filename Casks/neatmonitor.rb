@@ -1,6 +1,6 @@
 cask "neatmonitor" do
-  version "1.1.11"
-  sha256 "994298e54af3e98645e3de8041e94197d5a90d1d4b100ede6edb769133a1b6e0"
+  version "1.1.12"
+  sha256 "68c1f5383ba7b5afc2952c83a39cc9ee44a538a8016a29e7a27dd6425c407069"
 
   url "https://github.com/NeatMacApps/NeatMonitor/releases/download/v#{version}/NeatMonitor-#{version}.dmg"
   name "NeatMonitor"

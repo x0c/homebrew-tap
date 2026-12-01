@@ -2,7 +2,7 @@
 
 # x0c/homebrew-tap
 
-Homebrew tap for [subswap](https://github.com/x0c/subswap), [corral](https://github.com/corral-dev/corral), [agentsync](https://github.com/x0c/agentsync), and native Mac utilities from [NeatMacApps](https://github.com/NeatMacApps).
+Homebrew tap for [subswap](https://github.com/x0c/subswap), [corral](https://github.com/corral-dev/corral-tui), [agentsync](https://github.com/x0c/agentsync), and native Mac utilities from [NeatMacApps](https://github.com/NeatMacApps).
 
 ```bash
 brew install x0c/tap/subswap

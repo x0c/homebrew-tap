@@ -1,6 +1,6 @@
 # x0c/homebrew-tap
 
-[subswap](https://github.com/x0c/subswap)、[corral](https://github.com/corral-dev/corral) 和 [standup-reminder](https://github.com/x0c/standup-reminder) 的 Homebrew tap。
+[subswap](https://github.com/x0c/subswap)、[corral](https://github.com/corral-dev/corral-tui) 和 [standup-reminder](https://github.com/x0c/standup-reminder) 的 Homebrew tap。
 
 ```bash
 brew install x0c/tap/subswap

@@ -4,23 +4,23 @@ class Corral < Formula
   include Language::Python::Virtualenv
 
   desc "Terminal session handoff tool for Claude Code, Codex CLI, OpenCode, Cursor, Pi, and Antigravity"
-  homepage "https://github.com/corral-dev/corral"
-  version "1.0.6"
+  homepage "https://github.com/corral-dev/corral-tui"
+  version "1.0.7"
   license "MIT"
 
   on_macos do
-    url "https://github.com/corral-dev/corral/releases/download/v1.0.6/corral-1.0.6-cp310-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl"
-    sha256 "26b59a74c6d9bf764a3a3baf0eed9ca6c2fb10d89f1e9401ee9f885e29e0d5df"
+    url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.7/corral-1.0.7-cp310-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl"
+    sha256 "1c4469ac246ae57dcbf4a1e2dfe8e620890e81794eedeb691982ecaf48865ec0"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/corral-dev/corral/releases/download/v1.0.6/corral-1.0.6-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
-      sha256 "6292cf2cd12053012b3cd265201df028e495e18a43a0660cee3c61ac508acc8f"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.7/corral-1.0.7-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      sha256 "ff72ffb99f79e68b734ca64a8ba98a1bb5f6d2f77ad7e7e7d3952f12ce506f56"
     end
     on_arm do
-      url "https://github.com/corral-dev/corral/releases/download/v1.0.6/corral-1.0.6-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl"
-      sha256 "4c1ed49396e7baf995217abd97a3a3a350286724248935d7a556117ee64892ff"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.7/corral-1.0.7-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl"
+      sha256 "63de1ca50724c2599847e9e37d4d2ec285538531103dc5ade2d2779e44b5392b"
     end
   end
 

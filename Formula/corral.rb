@@ -15,12 +15,12 @@ class Corral < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.9/corral-1.0.9-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
-      sha256 "c0c313b837baa0cef3cb460137f80fbfb5cdf1fee425a872d3b41be72305b773"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.9/corral-1.0.9-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+      sha256 "a60150c477b6d9e183587d890ff650f5ad64547d418ea2fa165f72394c120329"
     end
     on_arm do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.9/corral-1.0.9-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl"
-      sha256 "0a05736714225877b499878b1fafe96b88c77782094bf19ed9ad312d9c44de1a"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.9/corral-1.0.9-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl"
+      sha256 "515c0964b8b00d67133649756d23616081c406a40a3aa1e62cbe2f295bbff839"
     end
   end
 

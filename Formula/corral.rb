@@ -5,22 +5,22 @@ class Corral < Formula
 
   desc "Terminal session handoff tool for Claude Code, Codex CLI, OpenCode, Cursor, Pi, and Antigravity"
   homepage "https://github.com/corral-dev/corral-tui"
-  version "1.0.9"
+  version "1.0.10"
   license "MIT"
 
   on_macos do
-    url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.9/corral-1.0.9-cp310-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl"
-    sha256 "a67aaf710837fff5d5e7dcad72a849415079d373b5bed69929e32a0614ebb138"
+    url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.10/corral-1.0.10-cp310-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl"
+    sha256 "367e4a0957900b20efa8c22cd67b4b553f134245e642d1887c99ce9cdb758488"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.9/corral-1.0.9-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-      sha256 "a60150c477b6d9e183587d890ff650f5ad64547d418ea2fa165f72394c120329"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.10/corral-1.0.10-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      sha256 "675dd6ebfb70927a13b6956a85685cdc563bb2617e31732c6e13251a0e6a2458"
     end
     on_arm do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.9/corral-1.0.9-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl"
-      sha256 "515c0964b8b00d67133649756d23616081c406a40a3aa1e62cbe2f295bbff839"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.10/corral-1.0.10-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl"
+      sha256 "f35b6116bda74acfa4396ee309623ea148ec1a563a889c2c8fbb831ef4e89aa2"
     end
   end
 
@@ -41,8 +41,8 @@ class Corral < Formula
   end
 
   resource "agent-session-control" do
-    url "https://github.com/x0c/agent-session-control/releases/download/v0.1.4/agent_session_control-0.1.4-py3-none-any.whl"
-    sha256 "780062cff852f6adef82c94a7057f7d95c8d8cd8768e1e96a1bfa4c9b8ea2392"
+    url "https://github.com/x0c/agent-session-control/releases/download/v0.1.5/agent_session_control-0.1.5-py3-none-any.whl"
+    sha256 "5d06e6ad0207646f953d2c32fbe84d79c12947085d09fb5360995bca6cabbba4"
   end
 
   resource "websockets" do

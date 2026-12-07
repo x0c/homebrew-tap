@@ -3,30 +3,30 @@
 class Corral < Formula
   desc "Terminal session handoff tool for Claude Code, Codex CLI, OpenCode, Cursor, Pi, and Antigravity"
   homepage "https://github.com/corral-dev/corral-tui"
-  version "1.0.25"
+  version "1.0.26"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.25/corral-1.0.25-aarch64-apple-darwin.tar.gz"
-      sha256 "57f7bb7c9b45fb429978dacc620fbaedca62e70fcc3035a5f1184d8404b624c2"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.26/corral-1.0.26-aarch64-apple-darwin.tar.gz"
+      sha256 "d1550b2a580a30ed7039f03ffa846ee472af863b0c98b32349722fa452793e7f"
     end
 
     on_intel do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.25/corral-1.0.25-x86_64-apple-darwin.tar.gz"
-      sha256 "87255fe445c570ba98d674550d3a88bdf1bc89efba9a5521109f52027dea58de"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.26/corral-1.0.26-x86_64-apple-darwin.tar.gz"
+      sha256 "dcc72847bc9c3c2a69da7151454d021af227d34b0a3bf09fccc3a89ae71d3953"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.25/corral-1.0.25-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "854d23971efd1badc29e2f791b15c6945aafa9414f6da33894e079174c2357a9"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.26/corral-1.0.26-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ac76fb6c1da40b9f24b87f71b32433dafa8c92cd1d475143985fac215b097ce2"
     end
 
     on_intel do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.25/corral-1.0.25-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "25d244fd888ef4a3a8f171d1153438d6cec9b052fb5542c941d174e648342cd8"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.26/corral-1.0.26-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "25452689cb796f164fde49da70604c7a99100c4936be2d9c585885b51778bad6"
     end
   end
 

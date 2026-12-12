@@ -2,12 +2,13 @@
 
 # x0c/homebrew-tap
 
-Homebrew tap for [subswap](https://github.com/x0c/subswap), [corral](https://github.com/corral-dev/corral-tui), [agentsync](https://github.com/x0c/agentsync), and native Mac utilities from [NeatMacApps](https://github.com/NeatMacApps).
+Homebrew tap for [subswap](https://github.com/x0c/subswap), [corral](https://github.com/corral-dev/corral-tui), [agentsync](https://github.com/x0c/agentsync), [disksweep](https://github.com/x0c/disksweep), and native Mac utilities from [NeatMacApps](https://github.com/NeatMacApps).
 
 ```bash
 brew install x0c/tap/subswap
 brew install x0c/tap/corral
 brew install x0c/tap/standup-reminder
+brew install x0c/tap/disksweep
 ```
 
 Or tap first:
@@ -17,6 +18,7 @@ brew tap x0c/tap
 brew install subswap
 brew install x0c/tap/corral
 brew install standup-reminder
+brew install disksweep
 ```
 
 Use the fully-qualified `x0c/tap/corral` formula. Do **not** run `brew install corral` — homebrew-core already has an unrelated Pony-language package with that name.

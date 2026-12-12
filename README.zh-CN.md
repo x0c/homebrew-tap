@@ -2,12 +2,13 @@
 
 # x0c/homebrew-tap
 
-面向 [subswap](https://github.com/x0c/subswap)、[corral](https://github.com/corral-dev/corral-tui)、[agentsync](https://github.com/x0c/agentsync) 以及 [NeatMacApps](https://github.com/NeatMacApps) 原生 Mac 工具集的共用 Homebrew tap。
+面向 [subswap](https://github.com/x0c/subswap)、[corral](https://github.com/corral-dev/corral-tui)、[agentsync](https://github.com/x0c/agentsync)、[disksweep](https://github.com/x0c/disksweep) 以及 [NeatMacApps](https://github.com/NeatMacApps) 原生 Mac 工具集的共用 Homebrew tap。
 
 ```bash
 brew install x0c/tap/subswap
 brew install x0c/tap/corral
 brew install x0c/tap/standup-reminder
+brew install x0c/tap/disksweep
 ```
 
 也可先添加 tap：
@@ -17,6 +18,7 @@ brew tap x0c/tap
 brew install subswap
 brew install x0c/tap/corral
 brew install standup-reminder
+brew install disksweep
 ```
 
 Corral 开发机 CLI 必须使用完整名称 `x0c/tap/corral`。不要运行 `brew install corral`：homebrew-core 中另有同名的 Pony 工具。

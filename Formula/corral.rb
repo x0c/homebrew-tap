@@ -7,9 +7,15 @@ class Corral < Formula
   license "MIT"
 
   on_macos do
-    url "https://github.com/corral-dev/corral-tui/archive/refs/tags/v1.0.32.tar.gz"
-    sha256 "ae67255d6afa82c0ae1199f3283329cc4e9bc88adfcfeea28f671b221d8e4952"
-    depends_on "rust" => :build
+    on_arm do
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.32/corral-1.0.32-aarch64-apple-darwin.tar.gz"
+      sha256 "2222c58eb6323f523fc7e686e4a4b2ed7f0addc548a3a36c7d0e0e08b960df18"
+    end
+
+    on_intel do
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.32/corral-1.0.32-x86_64-apple-darwin.tar.gz"
+      sha256 "4536fb2d811cbf99c4213860cb679ed50b4cfba6d6f19e5222b1977e259d2354"
+    end
   end
 
   on_linux do
@@ -27,17 +33,12 @@ class Corral < Formula
   depends_on "tmux"
 
   def install
-    if File.exist?("corral") && !File.symlink?("corral") && File.exist?("corral-tui-rs")
+    if File.exist?("corral") && !File.symlink?("corral")
       bin.install "corral"
-      bin.install "corral-tui-rs"
-    elsif File.exist?("corral-rs") && File.exist?("corral-tui-rs")
-      bin.install "corral-rs" => "corral"
-      bin.install "corral-tui-rs"
     else
-      system "cargo", "build", "--release", "--manifest-path", "corral-rs/Cargo.toml", "--bin", "corral-rs", "--bin", "corral-tui-rs"
-      bin.install "corral-rs/target/release/corral-rs" => "corral"
-      bin.install "corral-rs/target/release/corral-tui-rs"
+      bin.install "corral-rs" => "corral"
     end
+    bin.install "corral-tui-rs"
     bin.install_symlink "corral" => "corral-rs"
     pkgshare.install "plugins" if File.directory?("plugins")
   end

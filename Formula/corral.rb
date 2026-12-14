@@ -3,39 +3,42 @@
 class Corral < Formula
   desc "Terminal session handoff tool for Claude Code, Codex CLI, OpenCode, Cursor, Pi, and Antigravity"
   homepage "https://github.com/corral-dev/corral-tui"
-  version "1.0.31"
+  version "1.0.32"
   license "MIT"
 
   on_macos do
-    on_arm do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.31/corral-1.0.31-aarch64-apple-darwin.tar.gz"
-      sha256 "e829e7e7a285bf4deee2904e613144fef2d0d355dade19b5180fb27c6eca4f2f"
-    end
-
-    on_intel do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.31/corral-1.0.31-x86_64-apple-darwin.tar.gz"
-      sha256 "e760b183a4ef6d0edae4bd38fc662c3a81438a6a92d15ef0e8ad472ae330c093"
-    end
+    url "https://github.com/corral-dev/corral-tui/archive/refs/tags/v1.0.32.tar.gz"
+    sha256 "ae67255d6afa82c0ae1199f3283329cc4e9bc88adfcfeea28f671b221d8e4952"
+    depends_on "rust" => :build
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.31/corral-1.0.31-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "bcc4a97fb286bc2d02d812bc57ba6ba13cdfcdb7c16119cff6fa140eadb89bdf"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.32/corral-1.0.32-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "264201fd8c6af4686b111db1bfcf6e0a728b942f5a986b77d13802f2d0ba4623"
     end
 
     on_intel do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.31/corral-1.0.31-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d793fe3bb95caca050a9cac848a71ca03472fcc60e111e47921c14f65d9d01d6"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.0.32/corral-1.0.32-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "97642abc0b659dcef36f468ce1b52c80fe0b78a4e194432e32811b4577dbfdb5"
     end
   end
 
   depends_on "tmux"
 
   def install
-    bin.install "corral-rs"
-    bin.install "corral-tui-rs"
-    bin.install_symlink "corral-rs" => "corral"
+    if File.exist?("corral") && !File.symlink?("corral") && File.exist?("corral-tui-rs")
+      bin.install "corral"
+      bin.install "corral-tui-rs"
+    elsif File.exist?("corral-rs") && File.exist?("corral-tui-rs")
+      bin.install "corral-rs" => "corral"
+      bin.install "corral-tui-rs"
+    else
+      system "cargo", "build", "--release", "--manifest-path", "corral-rs/Cargo.toml", "--bin", "corral-rs", "--bin", "corral-tui-rs"
+      bin.install "corral-rs/target/release/corral-rs" => "corral"
+      bin.install "corral-rs/target/release/corral-tui-rs"
+    end
+    bin.install_symlink "corral" => "corral-rs"
     pkgshare.install "plugins" if File.directory?("plugins")
   end
 

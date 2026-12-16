@@ -1,6 +1,6 @@
 cask "neatwebapp" do
-  version "0.3.38"
-  sha256 "f04bb08686a262de5268bd415aa535aecb1590649e20ee8cf9ec17245e01d025"
+  version "0.3.40"
+  sha256 "5661347521f72475e00d7a33812ee81d1ebf52ef943b79322e25ca79b326303c"
 
   url "https://github.com/NeatMacApps/NeatWebApp/releases/download/v#{version}/NeatWebApp-#{version}.dmg"
   name "NeatWebApp"

@@ -3,30 +3,30 @@
 class Corral < Formula
   desc "Terminal session handoff tool for Claude Code, Codex CLI, OpenCode, Cursor, Pi, and Antigravity"
   homepage "https://github.com/corral-dev/corral-tui"
-  version "1.1.1"
+  version "1.1.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.1/corral-1.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "b27271b0e6211e146ba55f778eaf26ab8c9fa4a40c23fb97ae2d53ec6630f462"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.2/corral-1.1.2-aarch64-apple-darwin.tar.gz"
+      sha256 "1cac24724a0227b6ce4bbfc4866e583b7d0a97c6d1d3448f446de6fdda75f90f"
     end
 
     on_intel do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.1/corral-1.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "226082540d448f61cd3208902e84a79267d5ce33ed971d8203415465d1289e98"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.2/corral-1.1.2-x86_64-apple-darwin.tar.gz"
+      sha256 "464b16a1230044b5a1c2e353ab521963d7ea1831f7cabb5915a7383b20d8bcf8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.1/corral-1.1.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9c057d7b20cac6839f9eab924ffad57fa3d83c88bbd13b1900ea211d6c2150e8"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.2/corral-1.1.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bcccbc6cfe3a86f1077888bb69001d068aa54b10964d46f158648aab11e4717c"
     end
 
     on_intel do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.1/corral-1.1.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8ab2047588e50ede38b73fd579a3694a1a64fa971e47f18a29a1cc71ff5196db"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.2/corral-1.1.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9e909c4315ce95223799085b5f7576b9d2d3f9cd9b82813e0af53248dc16cd62"
     end
   end
 

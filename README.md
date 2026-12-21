@@ -2,6 +2,10 @@
 
 # x0c/homebrew-tap
 
+<!-- no-claude-badge:start -->
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-dc2626.svg)](./LICENSE) [![Anthropic Claude: Prohibited](https://img.shields.io/badge/Anthropic_Claude-Prohibited-dc2626.svg)](./LICENSE)
+<!-- no-claude-badge:end -->
+
 Homebrew tap for [subswap](https://github.com/x0c/subswap), [corral](https://github.com/corral-dev/corral-tui), [agentsync](https://github.com/x0c/agentsync), [disksweep](https://github.com/x0c/disksweep), and native Mac utilities from [NeatMacApps](https://github.com/NeatMacApps).
 
 ```bash

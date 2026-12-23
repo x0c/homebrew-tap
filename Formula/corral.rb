@@ -3,30 +3,30 @@
 class Corral < Formula
   desc "Terminal session handoff tool for Claude Code, Codex CLI, OpenCode, Cursor, Pi, and Antigravity"
   homepage "https://github.com/corral-dev/corral-tui"
-  version "1.1.3"
+  version "1.1.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.3/corral-1.1.3-aarch64-apple-darwin.tar.gz"
-      sha256 "4ac52016b2b2276fa4c63fc0d305ffe5df51d1f351c2e95a3ab624feda5cfe9f"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.4/corral-1.1.4-aarch64-apple-darwin.tar.gz"
+      sha256 "62d9d2dfc948217be310a3be9311c66535e68dbf1eeb76a45f4764d071c31d5e"
     end
 
     on_intel do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.3/corral-1.1.3-x86_64-apple-darwin.tar.gz"
-      sha256 "43fec9ba47c30843419ecf151171873a700cfeeaaf59920b9c0f486b0e6870a2"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.4/corral-1.1.4-x86_64-apple-darwin.tar.gz"
+      sha256 "d834be8cf8212521ac30f52301f9ed9e520f5caf8b9e421bedb802249aced2d0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.3/corral-1.1.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d4cc236e3f5523747d39a5d00720f1bd6c7cdaa0a7507c99419d256d88ddee1e"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.4/corral-1.1.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "282157fe367d8484e3d07ef1add926d5df37a8d47677600b3f2f1835bf6dcbe2"
     end
 
     on_intel do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.3/corral-1.1.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e70a7ede5a1ab346d839934bb326e655bb71bf690e6be35b4e797cd5fa828c17"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.4/corral-1.1.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cf649fe3870e169011a3fda1042923c38f2a126f593a6915a169708c3fc1f2b2"
     end
   end
 
@@ -41,6 +41,11 @@ class Corral < Formula
     bin.install "corral-tui-rs"
     bin.install_symlink "corral" => "corral-rs"
     pkgshare.install "plugins" if File.directory?("plugins")
+    if OS.mac?
+      system "/usr/bin/codesign", "--verify", "--strict",
+        "-R=identifier \"com.caozc.corral.cli\" and anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.13] exists",
+        (bin/"corral").to_s
+    end
   end
 
   test do

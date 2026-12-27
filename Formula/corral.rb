@@ -3,37 +3,40 @@
 class Corral < Formula
   desc "Terminal session handoff tool for Claude Code, Codex CLI, OpenCode, Cursor, Pi, and Antigravity"
   homepage "https://github.com/corral-dev/corral-tui"
-  version "1.1.5"
+  version "1.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.5/corral-1.1.5-aarch64-apple-darwin.tar.gz"
-      sha256 "0db114927d2f46fa38eacc0c7137460ab243af7e3c0abd0d734e2f10660d04d2"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.2.0/corral-1.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "f9d1c654d403567db2b07b20f5ef88391217deba1551e7ee6486da98be7af7c2"
     end
 
     on_intel do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.5/corral-1.1.5-x86_64-apple-darwin.tar.gz"
-      sha256 "590b3923e722fe9f82b134d92e8ce83f076fd4f394c173d9a919250024f4e2eb"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.2.0/corral-1.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "ee28997907d73637c7cc1bd3edca01cfb1432d9dde4c94048416b89be35feb04"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.5/corral-1.1.5-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "11eb547a09f3203ea9c9dca20c1fba2322afd18e19ae194a57957733bb6261e0"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.2.0/corral-1.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1706dedfc7623109296b7dc80fd34dcd8f654a30a6bfcb4e757b8df6d97b14e9"
     end
 
     on_intel do
-      url "https://github.com/corral-dev/corral-tui/releases/download/v1.1.5/corral-1.1.5-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "902a32112339a737feda07bb09602add73bec4db33660ee2dc25225d9e42e979"
+      url "https://github.com/corral-dev/corral-tui/releases/download/v1.2.0/corral-1.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "db18770c2afe3bd73a723c2c90754dadb616fa76fda5309a1eedb92c1f908e9b"
     end
   end
 
   depends_on "tmux"
 
   def install
-    if File.exist?("corral") && !File.symlink?("corral")
+    if OS.mac? && File.directory?("CorralHost.app")
+      libexec.install "CorralHost.app"
+      bin.install_symlink libexec/"CorralHost.app/Contents/MacOS/corral" => "corral"
+    elsif File.exist?("corral") && !File.symlink?("corral")
       bin.install "corral"
     else
       bin.install "corral-rs" => "corral"
@@ -42,9 +45,15 @@ class Corral < Formula
     bin.install_symlink "corral" => "corral-rs"
     pkgshare.install "plugins" if File.directory?("plugins")
     if OS.mac?
-      system "/usr/bin/codesign", "--verify", "--strict",
-        "-R=identifier \"com.caozc.corral.cli\" and anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.13] exists",
-        (bin/"corral").to_s
+      if (libexec/"CorralHost.app").directory?
+        system "/usr/bin/codesign", "--verify", "--deep", "--strict",
+          "-R=identifier \"com.caozc.corral.host\" and anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.13] exists",
+          (libexec/"CorralHost.app").to_s
+      else
+        system "/usr/bin/codesign", "--verify", "--strict",
+          "-R=identifier \"com.caozc.corral.cli\" and anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.13] exists",
+          (bin/"corral").to_s
+      end
     end
   end
 
